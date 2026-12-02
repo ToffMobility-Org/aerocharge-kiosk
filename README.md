@@ -21,4 +21,7 @@ python3 -m http.server 4173
 
 ## 배포
 
-GitHub Pages의 `main` 브랜치 루트에서 바로 서비스할 수 있습니다.
+GitHub Pages는 `main` 브랜치 루트를 게시합니다.
+
+- [세로형 운영 화면](https://toffmobility-org.github.io/aerocharge-kiosk/)
+- [가로형 운영 화면](https://toffmobility-org.github.io/aerocharge-kiosk/hori/)
